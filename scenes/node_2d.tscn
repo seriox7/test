@@ -7,3 +7,10 @@ offset_right = 40.0
 offset_bottom = 23.0
 text = "hello world
 "
+
+[node name="Label2" type="Label" parent="."]
+offset_top = 17.0
+offset_right = 85.0
+offset_bottom = 66.0
+text = "hello again
+"
